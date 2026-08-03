@@ -1,0 +1,27 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Node modules & build (Frontend)
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Environment Variables
+.env
+*.env.local
+
+# Large Datasets
+*.csv
+notebooks/data/*.csv
+
+# PyCharm / IDE files
+.idea/
+.vscode/
